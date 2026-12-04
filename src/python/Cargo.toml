@@ -1,0 +1,31 @@
+[package]
+name = "demoparser2"
+version = "0.41.4"
+edition = "2021"
+
+
+[lib]
+name = "demoparser2"
+crate-type = ["cdylib"]
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+ahash = "0.8.3"
+pyo3 = { version = "0.27", features = ["extension-module", "generate-import-lib"] }
+derive_more = "0.99.17"
+itertools = "0.13.0"
+memmap2 = "0.9.4"
+parquet = { version = "59.1.0", default-features = false, features = ["zstd"] }
+protobuf-support = "3.3.0"
+serde_json = "1.0"
+
+[dependencies.parser]
+path = "../parser"
+
+[dependencies.csgoproto]
+path = "../csgoproto"
+[target.'cfg(not(target_env = "msvc"))'.dependencies]
+
+[profile.dev]
+overflow-checks = false

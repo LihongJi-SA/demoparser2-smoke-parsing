@@ -1,0 +1,23 @@
+target/
+.vscode/
+venv
+.venv
+flamegraph.svg
+perf.data
+perf.data.old
+junk.txt
+voxels.txt
+
+# Build outputs
+dist/
+build/
+*.whl
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Upstream 58 MB test asset; fetch it from LaihoE/demoparser if needed.
+src/parser/test_demo.dem
