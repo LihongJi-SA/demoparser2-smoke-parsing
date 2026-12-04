@@ -173,7 +173,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "demoparser2"
+name = "demoparser2_smoke_parsing"
 version = "0.41.4"
 dependencies = [
  "ahash",

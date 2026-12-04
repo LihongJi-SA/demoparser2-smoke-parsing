@@ -2,7 +2,7 @@ import unittest
 from unittest import TestCase
 from typing import Union
 
-from demoparser2 import DemoParser, WantedPropState
+from demoparser2_smoke_parsing import DemoParser, WantedPropState
 
 demo_path = "../parser/test_demo.dem"
 

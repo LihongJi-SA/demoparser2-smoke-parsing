@@ -4,11 +4,13 @@ A smoke-voxel-capable build of [LaihoE/demoparser](https://github.com/LaihoE/dem
 based on upstream tag `v0.41.4` (commit
 `db3ba5f7a1b02b8cb27d0063d52649883a98469c`).
 
-The Python distribution name is `demoparser2-smoke-parsing`; the import name is
-still `demoparser2`, because Python import identifiers cannot contain hyphens.
+The Python distribution name and import name are both
+`demoparser2_smoke_parsing`. Python import identifiers cannot contain hyphens,
+so the hyphenated spelling `demoparser2-smoke-parsing` is only accepted by pip
+(pip treats `-` and `_` as equivalent).
 
 ```python
-from demoparser2 import DemoParser
+from demoparser2_smoke_parsing import DemoParser
 ```
 
 ## Repository scope
@@ -52,11 +54,12 @@ Build a wheel and install it:
 pip install --no-deps dist/demoparser2_smoke_parsing-0.41.4-*.whl
 ```
 
-Because the distribution name differs from upstream, remove an older
-`demoparser2` distribution first if it is installed in the same environment:
+The distribution and import names also differ from upstream `demoparser2`, so
+both packages can be installed side by side. To replace a previously installed
+build of this fork:
 
 ```bash
-pip uninstall -y demoparser2 demoparser2-smoke-parsing
+pip uninstall -y demoparser2_smoke_parsing
 pip install --no-deps dist/demoparser2_smoke_parsing-0.41.4-*.whl
 ```
 
@@ -95,7 +98,7 @@ upstream if you want to run upstream's e2e tests.
 ## API example
 
 ```python
-from demoparser2 import DemoParser
+from demoparser2_smoke_parsing import DemoParser
 
 parser = DemoParser("demo.dem")
 rows = parser.parse_grenades(

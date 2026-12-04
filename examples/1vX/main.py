@@ -1,4 +1,4 @@
-from demoparser2 import DemoParser
+from demoparser2_smoke_parsing import DemoParser
 
 # 1vX
 X = 4

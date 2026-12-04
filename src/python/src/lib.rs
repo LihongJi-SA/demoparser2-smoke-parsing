@@ -36,7 +36,7 @@ use std::fs::File;
 use std::sync::Arc;
 
 use pyo3::create_exception;
-create_exception!(DemoParser, Exception, pyo3::exceptions::PyException);
+create_exception!(demoparser2_smoke_parsing, Exception, pyo3::exceptions::PyException);
 
 const SMOKE_GRID_DIM: usize = 32;
 const SMOKE_GRID_ROWS: usize = SMOKE_GRID_DIM * SMOKE_GRID_DIM;
@@ -2522,7 +2522,7 @@ fn find_type_of_vals(pairs: &Vec<&EventField>) -> Result<Option<Variant>, DemoPa
 }
 
 #[pymodule]
-fn demoparser2(_py: Python, m: &Bound<'_, PyModule>) -> PyResult<()> {
+fn demoparser2_smoke_parsing(_py: Python, m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_class::<DemoParser>()?;
     m.add_class::<WantedPropState>()?;
     Ok(())

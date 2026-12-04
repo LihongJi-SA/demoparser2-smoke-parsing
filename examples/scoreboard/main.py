@@ -1,4 +1,4 @@
-from demoparser2 import DemoParser
+from demoparser2_smoke_parsing import DemoParser
 
 
 parser = DemoParser("path_to_demo.dem")

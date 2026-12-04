@@ -1,1 +1,1 @@
-demoparser2.demoparser2
+demoparser2_smoke_parsing.demoparser2_smoke_parsing
